@@ -21,7 +21,9 @@ or
 
 `GIL [COMMAND] -h`
 
-See [usage examples](#usage-examples) below for more details, and the [command line arguments](#command-line-arguments) section for explanations of all arguments.
+See [[usage examples | Usage-Examples]] for examples, and the command line arguments documentation for explanations
+of arguments used for [[generating indexes | Running-GIL-From-the-Command-Line#Arguments-for-Index-Generation]] or
+[[creating sample sheets | Running-GIL-From-the-Command-Line#Arguments-for-Sample-Sheet-Creation]].
 
 # Running From a Cloned Repo
 

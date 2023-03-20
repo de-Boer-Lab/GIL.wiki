@@ -16,3 +16,7 @@
 - [[Using Custom Primer Sequences | Usage-Examples#Using-Custom-Primer-Sequences]]
 - [[Changing Index Length and Minimum Distance | Usage-Examples#Changing-Index-Length-and-Minimum-Distance]]
 - [[Making CDI Plates | Usage-Examples#Making-CDI-Plates]]
+# [[Ordering Primers | Ordering-Primers]]
+- [[Phosphorothioate Modification | Ordering-Primers#Phosphorothioate-Modification]]
+- [[Oligo Quality | Ordering-Primers#Oligo-Quality]]
+- [[Preparing Primer Plates | Ordering-Primers#Preparing-Primer-Plates]]

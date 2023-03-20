@@ -103,7 +103,7 @@ too similar to an existing set of indexes. For example, if you will be using the
 alongside commercial indexes such as NEBNext® Multiplex Oligos for Illumina®, you can ensure
 that none of the generated indexes are too similar by using the `--blocklist` option along with
 a file containing the indexes. A more detailed explanation of this option can be found in the
-[command line arguments](#command-line-arguments) section.
+[[usage examples | Usage-Examples#Using-a-Blocklist]] section.
 
 To select this dissimilar set, we first select a random sequence from the set of filtered
 indexes, then remove all sequences that are too similar to this sequence. We then repeat this
