@@ -13,7 +13,7 @@ If instead you [[cloned the repo without installing | Installation#Running-From-
 Below are explanations of the arguments for [index generation](#arguments-for-index-generation) (`generate_indexes` command) and
 [creating sample sheets for combinatorial indexing](#arguments-for-sample-sheet-creation) (`create_sample_sheets` command).
 
-See [[usage examples | #Usage-Examples]] for examples of how to use the two commands.
+See [[usage examples | Usage-Examples]] for examples of how to use the two commands.
 
 
 # Arguments for Index Generation
