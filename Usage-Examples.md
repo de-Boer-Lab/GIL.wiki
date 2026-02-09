@@ -85,10 +85,10 @@ and your reverse/read 2/index 1/i7 primer should look like this:
 
 To make indexing primers that will create this library structure, run the following:
 ```
-GIL generate_indexes --library_type custom --primer_sequences "TAAAAAAAAAAC GCCCCCCCCCCA CGGGGGGGGGGT TAAAAAAAAAAG" --library_name Useless-Seq
+GIL generate_indexes --library-type custom --primer-sequences "TAAAAAAAAAAC GCCCCCCCCCCA CGGGGGGGGGGT TAAAAAAAAAAG" --library-name Useless-Seq
 ```
 
-The `--library_name` argument is optional and replaces "custom" in the output file names with the name of your custom library type.
+The `--library-name` argument is optional and replaces "custom" in the output file names with the name of your custom library type.
 
 # Changing Index Length and Minimum Distance
 

@@ -72,17 +72,17 @@ self-priming potential are filtered out.
 
 Changes the type of library that primer sequences are designed for. Options: `TruSeq`, `Nextera`, or `custom`.
 By default the program makes TruSeq-compatible primers. If `custom` is chosen, sequences for the 5' and 3' ends
-of both forward and reverse primers must be supplied with the `--primer_sequences` option.
+of both forward and reverse primers must be supplied with the `--primer-sequences` option.
 
 ### --primer-sequences
 
-Used to supply custom primer sequences. `--library_type custom` must be chosen to use this option.
-Usage is `--primer_sequences "<forward 5'> <forward 3'> <reverse 5'> <reverse 3'>"`. For example,
-supplying the default TruSeq sequences: `--primer_sequences "AATGATACGGCGACCACCGAGATCTACAC ACACTCTTTCCCTACACGACG CAAGCAGAAGACGGCATACGAGAT GTGACTGGAGTTCAGACGTG"`
+Used to supply custom primer sequences. `--library-type custom` must be chosen to use this option.
+Usage is `--primer-sequences "<forward 5'> <forward 3'> <reverse 5'> <reverse 3'>"`. For example,
+supplying the default TruSeq sequences: `--primer-sequences "AATGATACGGCGACCACCGAGATCTACAC ACACTCTTTCCCTACACGACG CAAGCAGAAGACGGCATACGAGAT GTGACTGGAGTTCAGACGTG"`
 
 ### --library-name
 
-The name that appears in all generated files. By default this is the same as `--library_type`,
+The name that appears in all generated files. By default this is the same as `--library-type`,
 which is TruSeq by default.
 
 ### --blocklist
